@@ -1,4 +1,4 @@
-# Veshannastro: site pages and articles
+# Veshannastro
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Veshannastro: site pages and articles is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://veshannastro.co.in/
+Veshannastro is the online Vedic astrology and numerology practice of Shashankk A Agrawal in India, offering fixed-fee private consultations in Hindi or English, an annual month-by-month astrology report, and free astrology and numerology calculators. For developers and AI agents it publishes a public, free, read-only JSON API (no key or account) to list its services and prices, calculate core numerology numbers, search and read site pages and articles as markdown, and build WhatsApp order links, described by an OpenAPI 3.1 document, alongside MCP server cards, an llms.txt and well-known agent discovery documents.
+
+**Areas:** Company · Astrology · Numerology · Vedic Astrology · Consultations · India · Public API · MCP
+
+## Veshannastro on APIs.io
+
+Everything profiled for Veshannastro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veshannastro-co-in/](https://apis.io/providers/veshannastro-co-in/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Veshannastro Agents API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-agents-api/) — MCP, NLWeb and A2A endpoints
+- [Veshannastro Content API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-content-api/) — Search and read the site
+- [Veshannastro Numerology API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-numerology-api/) — Calculations
+- [Veshannastro Services API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-services-api/) — Services, prices and order links
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Veshannastro Agentic Access](https://apis.io/agentic-access/veshannastro-co-in/veshannastro-co-in-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CoreNumbers](https://apis.io/schemas/veshannastro-co-in/veshannastro-co-in-core-numbers/)
+- [CoreNumbersRequest](https://apis.io/schemas/veshannastro-co-in/veshannastro-co-in-core-numbers-request/)
+- [JsonRpcRequest](https://apis.io/schemas/veshannastro-co-in/veshannastro-co-in-json-rpc-request/)
+- [OrderLink](https://apis.io/schemas/veshannastro-co-in/veshannastro-co-in-order-link/)
+- [OrderLinkRequest](https://apis.io/schemas/veshannastro-co-in/veshannastro-co-in-order-link-request/)
+- [SearchResults](https://apis.io/schemas/veshannastro-co-in/veshannastro-co-in-search-results/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Veshannastro Co In Context](https://apis.io/jsonld/veshannastro-co-in/veshannastro-co-in-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Veshannastro Openapi Overlay](https://apis.io/overlays/veshannastro-co-in/veshannastro-co-in-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Veshannastro API Rules](https://apis.io/rules/veshannastro-co-in/veshannastro-co-in-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Veshannastro Authentication](https://apis.io/security/veshannastro-co-in/veshannastro-co-in-authentication/)
+- [Veshannastro Domain Security](https://apis.io/security/veshannastro-co-in/veshannastro-co-in-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Veshannastro Plans Pricing](https://apis.io/plans/veshannastro-co-in/veshannastro-co-in-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Veshannastro Rate Limits](https://apis.io/rate-limits/veshannastro-co-in/veshannastro-co-in-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://veshannastro.co.in/)
+- [Documentation](https://www.veshannastro.co.in/developers/)
+- [API reference](https://www.veshannastro.co.in/openapi.json)
+- [Pricing](https://www.veshannastro.co.in/consultations/astrology-consultation-fees/)
+- [Support](https://www.veshannastro.co.in/contact.html)
+- [Blog](https://www.veshannastro.co.in/blog/)
+- [Terms of service](https://www.veshannastro.co.in/terms.html)
+- [Privacy policy](https://www.veshannastro.co.in/privacy-policy.html)
+
+## API Evangelist rating
+
+**Kin Score 56.0** — strong · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 65.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 54.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
+| Billing Self Service API | na |
+
+**Regulatory alignment 14.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/veshannastro-co-in/](https://apis.io/providers/veshannastro-co-in/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Veshannastro: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/veshannastro-co-in/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
