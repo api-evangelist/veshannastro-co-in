@@ -74,10 +74,10 @@ Everything profiled for Veshannastro is published on APIs.io rather than in this
 
 ### APIs (4)
 
-- [Veshannastro Agents API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-agents-api/) — MCP, NLWeb and A2A endpoints
-- [Veshannastro Content API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-content-api/) — Search and read the site
 - [Veshannastro Numerology API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-numerology-api/) — Calculations
 - [Veshannastro Services API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-services-api/) — Services, prices and order links
+- [Veshannastro Agents API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-agents-api/) — MCP, NLWeb and A2A endpoints
+- [Veshannastro Content API](https://apis.io/apis/veshannastro-co-in/veshannastro-co-in-content-api/) — Search and read the site
 
 ### Published properties
 
@@ -152,23 +152,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.0** — strong · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 51.5** — developing · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 81.7 |
-| Contract quality | 65.6 |
-| Contract governance | 79.1 |
-| Operational transparency | 24.3 |
-| Developer ergonomics | 45.8 |
-| Access clarity | 48.5 |
+| Contract quality | 69.0 |
+| Contract governance | 35.6 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 41.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 54.7** — agent-native
+**Agent readiness 49.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
